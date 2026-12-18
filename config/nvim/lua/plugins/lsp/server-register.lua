@@ -6,6 +6,8 @@ local other_lsp = {
   "eslint",
   "jsonls",
   "lua_ls",
+  -- rust-analyzer は mason ではなく rustup で入れる（rustup component add rust-analyzer）
+  "rust_analyzer",
 }
 
 -- vim.lsp.enable()はnvim 0.11以降のAPIなので、古いnvim(glibcが古いマシンなど)では
