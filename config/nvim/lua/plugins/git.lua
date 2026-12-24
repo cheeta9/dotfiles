@@ -34,7 +34,8 @@ return {
             vim.keymap.set('n', '<Leader>ga', ':G add %:p<CR><CR>')
             vim.keymap.set('n', '<Leader>gc', ':G commit<CR><CR>')
             vim.keymap.set('n', '<Leader>gs', ':G status<CR>')
-            vim.keymap.set('n', '<Leader>gp', ':G push<CR>')
+            -- push は確認なしで実行されるので、gd と押し間違えにくい大文字にしている
+            vim.keymap.set('n', '<Leader>gP', ':G push<CR>')
             vim.keymap.set('n', '<Leader>gd', ':G diff<CR>')
             vim.keymap.set('n', '<Leader>gl', ':G log<CR>')
             vim.keymap.set('n', '<Leader>glo', ':G log --oneline<CR>')
